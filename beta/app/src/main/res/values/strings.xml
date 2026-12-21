@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Beta</string>
+    <string name="accessibility_label">Beta — voice control</string>
+    <string name="accessibility_description">Lets Beta switch Wi-Fi, Bluetooth, mobile data, hotspot and flight mode from Quick Settings, press WhatsApp\'s send button, take screenshots and lock the screen — only when you give a voice command. Beta works offline and sends nothing anywhere.</string>
+</resources>
